@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Comunidade Luiz Philippe — Entre no Grupo</title>
+<meta name="description" content="Faça parte da comunidade do Deputado Luiz Philippe de Orleans e Bragança. Receba informações em primeira mão.">
+
+<!-- Open Graph para anúncios Meta -->
+<meta property="og:title" content="Entre na Comunidade do Dep. Luiz Philippe">
+<meta property="og:description" content="Receba novidades, votações e bastidores diretamente no seu WhatsApp.">
+<meta property="og:type" content="website">
+
+<!-- Redirecionamento automático após 3s -->
+<meta http-equiv="refresh" content="3;url=https://chat.whatsapp.com/EDcH0dV4Xfh5E5xHaVzCjf">
+
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap');
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --verde: #1a6b3c;
+    --verde-light: #2a8a4e;
+    --verde-pale: #e8f5ed;
+    --gold: #c9a84c;
+    --gold-light: #e8c97a;
+    --off-white: #f8f6f1;
+    --text: #1a1a18;
+    --text-muted: #5a5a52;
+  }
+
+  html, body {
+    height: 100%;
+    background: var(--off-white);
+    font-family: 'DM Sans', sans-serif;
+    color: var(--text);
+    overflow: hidden;
+  }
+
+  /* Fundo com padrão geométrico sutil */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image:
+      repeating-linear-gradient(
+        45deg,
+        transparent,
+        transparent 40px,
+        rgba(26,107,60,0.03) 40px,
+        rgba(26,107,60,0.03) 41px
+      );
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  .page {
+    position: relative;
+    z-index: 1;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    gap: 0;
+  }
+
+  /* Faixa verde superior decorativa */
+  .stripe {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, var(--verde) 0%, var(--gold) 50%, var(--verde) 100%);
+  }
+
+  .card {
+    background: #fff;
+    border-radius: 20px;
+    padding: 3rem 2.5rem 2.5rem;
+    max-width: 420px;
+    width: 100%;
+    text-align: center;
+    box-shadow:
+      0 1px 2px rgba(0,0,0,0.04),
+      0 8px 32px rgba(0,0,0,0.08),
+      0 0 0 1px rgba(26,107,60,0.08);
+    animation: rise 0.6s cubic-bezier(0.22,1,0.36,1) both;
+  }
+
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(24px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  .emblem {
+    width: 72px;
+    height: 72px;
+    margin: 0 auto 1.5rem;
+    background: var(--verde-pale);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1.5px solid rgba(26,107,60,0.15);
+  }
+
+  .emblem svg {
+    width: 36px;
+    height: 36px;
+    color: var(--verde);
+  }
+
+  .eyebrow {
+    font-size: 0.7rem;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 0.6rem;
+  }
+
+  h1 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.75rem;
+    line-height: 1.2;
+    color: var(--text);
+    margin-bottom: 0.75rem;
+  }
+
+  h1 em {
+    font-style: italic;
+    color: var(--verde);
+  }
+
+  .subtitle {
+    font-size: 0.92rem;
+    color: var(--text-muted);
+    line-height: 1.6;
+    margin-bottom: 2rem;
+    font-weight: 300;
+  }
+
+  /* Barra de progresso */
+  .progress-wrap {
+    background: var(--verde-pale);
+    border-radius: 99px;
+    height: 4px;
+    overflow: hidden;
+    margin-bottom: 0.75rem;
+  }
+
+  .progress-bar {
+    height: 100%;
+    background: linear-gradient(90deg, var(--verde) 0%, var(--gold) 100%);
+    border-radius: 99px;
+    width: 0%;
+    animation: fill 3s linear forwards;
+  }
+
+  @keyframes fill {
+    from { width: 0%; }
+    to   { width: 100%; }
+  }
+
+  .progress-label {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    margin-bottom: 1.5rem;
+  }
+
+  /* Botão manual caso o redirect automático não funcione */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    background: var(--verde);
+    color: #fff;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 500;
+    padding: 0.85rem 2rem;
+    border-radius: 99px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.15s;
+    width: 100%;
+  }
+
+  .btn:hover {
+    background: var(--verde-light);
+    transform: translateY(-1px);
+  }
+
+  .btn svg {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+  }
+
+  .footer-note {
+    margin-top: 1.5rem;
+    font-size: 0.72rem;
+    color: #aaa;
+    line-height: 1.5;
+  }
+
+  /* Pingos decorativos de canto */
+  .dot {
+    position: fixed;
+    border-radius: 50%;
+    opacity: 0.06;
+    pointer-events: none;
+  }
+  .dot-1 { width: 300px; height: 300px; background: var(--verde); top: -80px; right: -80px; }
+  .dot-2 { width: 200px; height: 200px; background: var(--gold);  bottom: -60px; left: -60px; }
+</style>
+</head>
+<body>
+
+<div class="stripe"></div>
+<div class="dot dot-1"></div>
+<div class="dot dot-2"></div>
+
+<div class="page">
+  <div class="card">
+
+    <div class="emblem">
+      <!-- ícone de comunidade/pessoas -->
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+        <circle cx="9" cy="7" r="4"/>
+        <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+        <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+      </svg>
+    </div>
+
+    <p class="eyebrow">Deputado Federal · São Paulo</p>
+    <h1>Bem-vindo à <em>comunidade</em> do Luiz Philippe</h1>
+    <p class="subtitle">Você será redirecionado ao grupo do WhatsApp em instantes. Fique por dentro das votações, projetos e bastidores do mandato.</p>
+
+    <div class="progress-wrap">
+      <div class="progress-bar"></div>
+    </div>
+    <p class="progress-label">Abrindo o WhatsApp…</p>
+
+    <a class="btn" href="https://chat.whatsapp.com/EDcH0dV4Xfh5E5xHaVzCjf">
+      <svg viewBox="0 0 24 24" fill="currentColor">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+        <path d="M11.999 2C6.477 2 2 6.484 2 12.017c0 1.867.484 3.622 1.332 5.148L2 22l4.947-1.301A9.956 9.956 0 0 0 12 22c5.523 0 10-4.477 10-10S17.522 2 12 2z"/>
+      </svg>
+      Entrar no grupo agora
+    </a>
+
+    <p class="footer-note">
+      Ao entrar, você concorda em receber informações do mandato.<br>
+      Você pode sair do grupo a qualquer momento.
+    </p>
+
+  </div>
+</div>
+
+<script>
+  // Garantia extra: se o meta refresh não funcionar, redireciona via JS
+  setTimeout(function() {
+    window.location.href = 'https://chat.whatsapp.com/EDcH0dV4Xfh5E5xHaVzCjf';
+  }, 3000);
+</script>
+</body>
+</html>
